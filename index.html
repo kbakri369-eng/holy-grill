@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Holy Bite Grill</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+/* ---------- Global Style ---------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #000;
+    color: white;
+}
+
+header {
+    background: url('https://images.unsplash.com/photo-1606756790138-0b0ad5b708cd?auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 140px 20px;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 55px;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px black;
+}
+
+header p {
+    font-size: 22px;
+    margin-top: 10px;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Navigation */
+nav {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: red;
+}
+
+/* Sections */
+section {
+    padding: 60px 15%;
+}
+
+h2 {
+    color: red;
+    font-size: 35px;
+}
+
+/* Menu Cards */
+.menu-item {
+    background: #111;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 6px;
+    border-left: 6px solid red;
+    font-size: 20px;
+}
+
+/* Buttons */
+button {
+    background: red;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: white;
+    color: black;
+}
+
+/* Contact Icons */
+.icon {
+    font-size: 22px;
+    margin-right: 10px;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#order">Order</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+</nav>
+
+<!-- Header -->
+<header id="home">
+    <h1>Holy Bite Grill</h1>
+    <p>The Most Insane Food Experience in the City!</p>
+    <button onclick="location.href='#order'">ORDER NOW</button>
+</header>
+
+<!-- Menu Section -->
+<section id="menu">
+    <h2>🔥 Our Menu</h2>
+
+    <div class="menu-item">Burger — €10.00</div>
+    <div class="menu-item">Extra Burger — €12.00</div>
+    <div class="menu-item">Uneatable Burger — €19.00</div>
+    <div class="menu-item">Small Fries — €2.00</div>
+    <div class="menu-item">Big Fries — €4.00</div>
+    <div class="menu-item">Chicken — €19.00</div>
+    <div class="menu-item">Holy Wow Chicken — €31.00</div>
+
+    <button onclick="location.href='#order'">ORDER NOW</button>
+</section>
+
+<!-- Order Contact Section -->
+<section id="order">
+    <h2>📞 Order & Contact</h2>
+
+    <p><span class="icon">📍</span>Breßlauer Straße 20</p>
+    <p><span class="icon">📞</span>176 23446027</p>
+
+    <h3>Operating Hours:</h3>
+    <p>Monday — Sunday : 11AM – 11PM</p>
+
+    <button onclick="window.location.href='tel:17623446027'">CALL TO ORDER</button>
+</section>
+
+<!-- Google Maps -->
+<section>
+    <h2>📍 Find Us</h2>
+    <iframe 
+      src="https://www.google.com/maps?q=Breßlauer%20Stra%C3%9Fe%2020&output=embed"
+      width="100%" height="350" style="border:0;">
+    </iframe>
+</section>
+
+<!-- About Section -->
+<section id="about">
+    <h2>🍽 About Us</h2>
+    <p>At Holy Bite Grill, we don’t just serve food — we serve a wild, unforgettable flavor punch. 
+       Our recipes are crafted for those who dare to taste greatness. Once you take the first bite, 
+       nothing else will compare.</p>
+</section>
+
+<!-- Reviews Section -->
+<section id="reviews">
+    <h2>⭐ Customer Reviews</h2>
+    <p>“The Uneatable Burger nearly killed me, and I'd eat it again.” — *Future Reviewer*</p>
+    <p>“Holy Wow Chicken should be illegal.” — *Future Reviewer*</p>
+    <p>“More addictive than oxygen.” — *Future Reviewer*</p>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2025 Holy Bite Grill — All Rights Reserved
+</footer>
+
+</body>
+</html>
